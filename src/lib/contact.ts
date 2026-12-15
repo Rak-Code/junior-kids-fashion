@@ -1,5 +1,5 @@
 import { collection, addDoc, serverTimestamp } from "firebase/firestore";
-import { db } from "./firebase";
+import { getFirebaseServices } from "./firebase";
 
 export interface ContactFormData {
   parentName: string;
@@ -13,6 +13,7 @@ export interface ContactFormData {
 
 export const submitContactForm = async (data: ContactFormData): Promise<string> => {
   try {
+    const { db } = getFirebaseServices();
     const docRef = await addDoc(collection(db, "contacts"), {
       parentName: data.parentName,
       childName: data.childName,

@@ -3,6 +3,9 @@ import { initializeApp } from "firebase/app";
 import { getAuth, setPersistence, browserLocalPersistence } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
+import type { Auth } from "firebase/auth";
+import type { Firestore } from "firebase/firestore";
+import type { FirebaseStorage } from "firebase/storage";
 
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
@@ -19,14 +22,35 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// Initialize Firebase Authentication and get a reference to the service
-const auth = getAuth(app);
+type FirebaseServices = {
+  auth: Auth;
+  db: Firestore;
+  storage: FirebaseStorage;
+};
 
-// Initialize Firestore
-const db = getFirestore(app);
+let services: FirebaseServices | undefined;
 
-// Initialize Firebase Storage
-const storage = getStorage(app);
+/** Initialize browser-only Firebase services on demand, never during SSR. */
+export function getFirebaseServices(): FirebaseServices {
+  if (typeof window === "undefined") {
+    throw new Error("Firebase client services are unavailable during server rendering");
+  }
+
+  if (!services) {
+    const auth = getAuth(app);
+    services = {
+      auth,
+      db: getFirestore(app),
+      storage: getStorage(app),
+    };
+
+    setPersistence(auth, browserLocalPersistence).catch((error: unknown) => {
+      console.error("Error setting persistence:", error);
+    });
+  }
+
+  return services;
+}
 
 // Initialize Analytics only on client side
 let analytics: any = null;
@@ -36,11 +60,6 @@ if (typeof window !== "undefined") {
   }).catch(() => {
     console.warn("Analytics not available in this environment");
   });
-
-  // Set persistence to LOCAL so users stay logged in (client-side only)
-  setPersistence(auth, browserLocalPersistence).catch((error: any) => {
-    console.error("Error setting persistence:", error);
-  });
 }
 
-export { app, auth, db, storage, analytics };
+export { app, analytics };
