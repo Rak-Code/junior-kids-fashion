@@ -13,13 +13,17 @@ import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
 import { submitContactForm } from "@/lib/contact";
-import heroChild from "@/assets/Untitled_page-0001.jpg";
-import g1 from "@/assets/Untitled_page-0002.jpg";
-import g2 from "@/assets/Untitled_page-0003.jpg";
-import g3 from "@/assets/Untitled_page-0004.jpg";
-import g4 from "@/assets/Untitled_page-0005.jpg";
-import g5 from "@/assets/Untitled_page-0006.jpg";
-import g6 from "@/assets/Untitled_page-0007.jpg";
+import hero1 from "@/assets/hero1.jpg";
+import hero2 from "@/assets/hero2.jpg";
+import hero3 from "@/assets/hero3.jpg";
+import hero4 from "@/assets/hero4.jpg";
+import hero5 from "@/assets/hero5.jpg";
+import hero6 from "@/assets/hero6.jpg";
+import hero7 from "@/assets/hero7.jpg";
+import hero8 from "@/assets/hero8.jpg";
+import hero9 from "@/assets/hero9.jpg";
+import hero10 from "@/assets/hero10.jpg";
+import hero11 from "@/assets/hero11.jpg";
 import brandLogo from "@/assets/new_logo.jpeg";
 
 export const Route = createFileRoute("/")({
@@ -106,7 +110,7 @@ function Hero() {
 
           <div className="mt-8 flex items-center gap-4 sm:mt-10 sm:gap-6">
             <div className="flex -space-x-3">
-              {[g1, g4, g3, g5].map((src, i) => (
+              {[hero2, hero3, hero4, hero5].map((src, i) => (
                 <img
                   key={i}
                   src={src}
@@ -133,7 +137,7 @@ function Hero() {
         <div className="relative animate-fade-up">
           <div className="relative mx-auto aspect-[4/5] w-full max-w-[20rem] overflow-hidden rounded-2xl bg-card shadow-luxe sm:max-w-md sm:rounded-[2rem]">
             <img
-              src={heroChild}
+              src={hero1}
               alt="Young Indian child model"
               width={1024}
               height={1280}
@@ -334,12 +338,16 @@ function Services() {
 /* ---------------- GALLERY ---------------- */
 function Gallery() {
   const images = [
-    { src: g1, h: "h-80" },
-    { src: g3, h: "h-[26rem]" },
-    { src: g5, h: "h-96" },
-    { src: g2, h: "h-72" },
-    { src: g4, h: "h-[22rem]" },
-    { src: g6, h: "h-80" },
+    { src: hero2, h: "h-80" },
+    { src: hero3, h: "h-[26rem]" },
+    { src: hero4, h: "h-96" },
+    { src: hero5, h: "h-72" },
+    { src: hero6, h: "h-[22rem]" },
+    { src: hero7, h: "h-80" },
+    { src: hero8, h: "h-96" },
+    { src: hero9, h: "h-72" },
+    { src: hero10, h: "h-[26rem]" },
+    { src: hero11, h: "h-80" },
   ];
   return (
     <section id="gallery" className="bg-muted py-16 sm:py-24">
