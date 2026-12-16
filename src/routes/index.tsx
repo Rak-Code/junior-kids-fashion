@@ -503,7 +503,6 @@ function Process() {
 /* ---------------- FAQ ---------------- */
 function FAQ() {
   const faqs = [
-    { q: "Is registration free?", a: "Yes — registering your child's profile on Junior Kids Fashion Week is completely free. We never charge parents to view or apply to verified opportunities." },
     { q: "What age groups can join?", a: "We accept children between the ages of 2 and 16 years across all genders, body types and backgrounds." },
     { q: "Do parents need to be involved?", a: "Absolutely. Parental involvement and consent is mandatory at every stage — from profile review to on-set coordination." },
     { q: "How are opportunities shared?", a: "Once shortlisted, we reach out directly via call and WhatsApp with full project details, brand information and timelines." },
@@ -612,7 +611,7 @@ function Contact() {
           </p>
 
           <div className="mt-10 space-y-5">
-            <ContactItem icon={Phone} label="Call us" value="+91 99877 02215" href="tel:+919987702215" />
+            <ContactItem icon={Phone} label="Altamash Shaikh" value="+91 91693 33346" href="tel:+919169333346" />
             <ContactItem icon={Mail} label="Email" value="Info@juniorkidsfashionweek.com" href="mailto:Info@juniorkidsfashionweek.com" />
           </div>
         </div>
@@ -779,7 +778,8 @@ function Footer() {
           <div>
             <h4 className="font-display text-sm font-bold uppercase tracking-wider text-mist">Contact</h4>
             <ul className="mt-4 space-y-3 text-sm text-secondary-foreground/70">
-              <li><a href="tel:+919987702215" className="hover:text-mist">+91 99877 02215</a></li>
+              <li>Altamash Shaikh</li>
+              <li><a href="tel:+919169333346" className="hover:text-mist">+91 91693 33346</a></li>
               <li><a href="mailto:Info@juniorkidsfashionweek.com" className="hover:text-mist break-all">Info@juniorkidsfashionweek.com</a></li>
             </ul>
           </div>
@@ -814,7 +814,7 @@ function FloatingActions() {
   return (
     <div className="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
       <a
-        href="https://wa.me/919987702215?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Junior%20Kids%20Fashion%20Week."
+        href="https://wa.me/919169333346?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Junior%20Kids%20Fashion%20Week."
         target="_blank"
         rel="noreferrer"
         aria-label="Chat with Junior Kids Fashion Week on WhatsApp"
@@ -824,7 +824,7 @@ function FloatingActions() {
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26L4.5 19.5l3.155-.807zM17.075 14.5c-.149-.247-.55-.395-1.151-.695-.602-.3-3.555-1.756-4.106-1.955-.55-.2-.95-.3-1.35.3-.4.6-1.55 1.95-1.9 2.35-.35.4-.7.45-1.3.15-2.7-1.35-4.5-2.4-6.3-5.45-.475-.825.475-.765 1.36-2.535.15-.3.075-.55-.025-.75-.1-.2-.9-2.15-1.225-2.95-.325-.775-.65-.675-.9-.675-.225-.025-.5-.025-.75-.025-.25 0-.7.1-1.05.5-.35.4-1.4 1.35-1.4 3.3 0 1.95 1.45 3.85 1.65 4.1.2.25 2.85 4.35 6.9 6.1 4.05 1.75 4.05 1.15 4.8 1.1.75-.05 2.4-.975 2.75-1.925.35-.95.35-1.75.25-1.925z"/></svg>
       </a>
       <a
-        href="tel:+919987702215"
+        href="tel:+919169333346"
         aria-label="Call"
         className="grid h-12 w-12 place-items-center rounded-full bg-gradient-minimal text-secondary-foreground shadow-luxe transition-transform hover:scale-110"
       >
