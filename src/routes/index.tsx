@@ -621,6 +621,7 @@ function Contact() {
           <div className="mt-10 space-y-5">
             <ContactItem icon={Phone} label="Altamash Shaikh" value="+91 91693 33346" href="tel:+919169333346" />
             <ContactItem icon={Mail} label="Email" value="Info@juniorkidsfashionweek.com" href="mailto:Info@juniorkidsfashionweek.com" />
+            <ContactItem icon={MapPin} label="Office Address" value="A-104, Shree Ganesh Industrial Estate, Near Gajanan Society, Akurli Road, Kurla West, Mumbai, Maharashtra 400070" href="https://goo.gl/maps/XYZ123" />
           </div>
         </div>
 
@@ -789,6 +790,7 @@ function Footer() {
               <li>Altamash Shaikh</li>
               <li><a href="tel:+919169333346" className="hover:text-mist">+91 91693 33346</a></li>
               <li><a href="mailto:Info@juniorkidsfashionweek.com" className="hover:text-mist break-all">Info@juniorkidsfashionweek.com</a></li>
+              <li><a href="https://goo.gl/maps/XYZ123" className="hover:text-mist" target="_blank" rel="noreferrer">View on Google Maps</a></li>
             </ul>
           </div>
         </div>
